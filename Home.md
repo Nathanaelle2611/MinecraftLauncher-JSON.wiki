@@ -10,6 +10,8 @@ Si vous ne savez pas utiliser JSON, vous pouvez apprendre ici: https://la-cascad
 * La configuration du JSON
 * La mise en place du serveur S-Update
 
-###La configuration de votre fichier JSON
+### La configuration de votre fichier JSON
 Les premiers éléments de votre fichier vont être la configuration de la fenêtre, et de son apparence.
-On vous demande en premier lieu une valeur `launcher-name` qui devra contenir le nom de votre launcher (nom de la fenêtre & du dossier contenant les fichiers du jeu. Ex: %appdata%/.MonSuperLauncher)
+1. On vous demande en premier lieu une valeur `launcher-name` qui devra contenir le nom de votre launcher (nom de la fenêtre & du dossier contenant les fichiers du jeu. Ex: %appdata%/.MonSuperLauncher)
+2. On vous demandera ensuite de renseigner le champ `has-window-mover` par un boolean (true ou false) pour définir si votre fenêtre pourra être déplacée par un simple drag sur celle-ci.
+3. Ensuite, vient le champ `undecorated`. Si cette valeur est sur true, la fenêtre ne sera pas décorée. (pas de bordures par défaut de votre OS, ou encore de bouton fermer/réduire. Utile si vous voulez ajouter les votre)
