@@ -1,0 +1,11 @@
+# MinecraftLauncher-JSON, qu'est-ce que c'est ?
+MinecraftLauncher-JSON est un créateur de launcher via un simple fichier de configuration JSON hébergé sur un serveur web.
+Vous avez simplement à télécharger le jar du bootstrap (c'est le même pour tout le monde, sachant qu'il y a un système d'auto update 😄 ), à l'ouvrir, et à modifier le fichier `update-url` contenu dans le package `fr/nathanael2611/minecraftlauncherjson/bootstrap/` en y renseignant le lien de votre fichier JSON.
+
+# Comment configurer ce fichier JSON afin de créer mon launcher ?
+C'est tout simple, comme dit, cela fonctionne avec un fichier de configuration, où vous renseignerez les différents éléments de votre launcher.
+Si vous ne savez pas utiliser JSON, vous pouvez apprendre ici: https://la-cascade.io/json-pour-les-debutants/
+
+## Les différentes étapes de la création de votre launcher
+* La configuration du JSON
+* La mise en place du serveur S-Update
