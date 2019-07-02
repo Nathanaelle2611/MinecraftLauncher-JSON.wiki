@@ -9,3 +9,7 @@ Si vous ne savez pas utiliser JSON, vous pouvez apprendre ici: https://la-cascad
 ## Les différentes étapes de la création de votre launcher
 * La configuration du JSON
 * La mise en place du serveur S-Update
+
+###La configuration de votre fichier JSON
+Les premiers éléments de votre fichier vont être la configuration de la fenêtre, et de son apparence.
+On vous demande en premier lieu une valeur `launcher-name` qui devra contenir le nom de votre launcher (nom de la fenêtre & du dossier contenant les fichiers du jeu. Ex: %appdata%/.MonSuperLauncher)
