@@ -20,9 +20,7 @@ Les premiers éléments de votre fichier vont être la configuration de la fenê
 6. Ensuite, vous serez encore une fois confronté à un sous objet nommé `background`, qui comme son nom l'indique, définira le type de fond de votre fenêtre. Premièrement, la valeur `type`, qui peut être remplie par "color" ou "image". Vous pouvez donc choisir entre mettre une couleur ou une image en fond. Ensuite, la valeur `value` devra être remplie selon si vous avez choisit une image ou une couleur. Pour ce qui est des couleurs, vous devez mettre une couleur hexadécimale ou écrivez juste "transparent" si vous souhaitez un fond transparent (ce qui avouons le, est inutile ^^). Pour ce qui est des images, comme pour l'icone, mettez simplement le lien vers l'image de votre choix.
 7. Passons à la configuration du serveur d'update de votre launcher. Vous allez donc devoir créer un objet nommé "launch" qui va contenir plusieurs paramètres: premièrement `use-custom-jre` qui est un boolean qui définira si oui ou non, un JRE est fourni avec votre launcher. Si vous mettez true, le JRE devra se trouver dans le dossier `/files/JRE/` de votre serveur S-Update. Ensuite, vous aurez `s-update-server` qui contient simplement le lien de votre serveur S-Update. Pour finir vous avez le boolean `url-rewrite` qu'il faut activer si vous devez écrire le index.php pour accéder à votre serveur S-Update depuis votre navigateur. (PS: de base, mettez le en false)
 8. Ensuite, viennent les options de confidentialité. (Donc les champs de mot de passe et d'email) 
-1. serg
-2. sergs 
-9. dgdrtg
+  * Test 
 /* La documentation n'est pas terminée veuillez aller voir le JSON d'exemple pour avoir une idée de quoi faire */
 
 # JSON d'exemple
