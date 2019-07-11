@@ -18,3 +18,8 @@ Les premiers éléments de votre fichier vont être la configuration de la fenê
 4. Puis, vous devrez définir une icone à votre launcher. Veuillez simplement mettre un lien vers l'image de votre choix. 
 5. Vient ensuite la configuration des paramètres de taille de votre fenêtre. C'est donc un sous objet de type `base-size` contenant les valeurs suivantes qu'il faudra remplir: `width` comme son nom l'indique, c'est la largeur par défaut de votre fenêtre (en pixels), `height` comme son nom l'indique, c'est la hauteur par défaut de votre fenêtre (en pixels), puis ensuite vient la valeur de type boolean (true ou false) `resizable` qui, quand il est sur false, fait en sorte que la fenêtre ne puisse pas être redimensionnée.
 6. Ensuite, vous serez encore une fois confronté à un sous objet nommé `background`, qui comme son nom l'indique, définira le type de fond de votre fenêtre. Premièrement, la valeur `type`, qui peut être remplie par "color" ou "image". Vous pouvez donc choisir entre mettre une couleur ou une image en fond. Ensuite, la valeur `value` devra être remplie selon si vous avez choisit une image ou une couleur. Pour ce qui est des couleurs, vous devez mettre une couleur hexadécimale ou écrivez juste "transparent" si vous souhaitez un fond transparent (ce qui avouons le, est inutile ^^). Pour ce qui est des images, comme pour l'icone, mettez simplement le lien vers l'image de votre choix.
+
+/* La documentation n'est pas terminée veuillez aller voir le JSON d'exemple pour avoir une idée de quoi faire */
+
+# JSON d'exemple
+http://kyrgon.fr/nathanael2611/minecraftlaunchergenerator/test.json
